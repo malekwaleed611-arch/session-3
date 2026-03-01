@@ -1,0 +1,38 @@
+.one{
+    background-color: blue;
+}
+.two{
+    background-color: brown;
+}
+#three{
+    background-color: azure;
+}
+#four{
+    background-color: burlywood;
+}
+p{ 
+    background-color: darkgreen;
+}
+h1{
+    color: darksalmon;
+    
+}
+h2{
+    color: goldenrod;
+}
+nav{
+    display: flex;
+    background-color: darksalmon;
+    border: 3px black dotted;
+}
+nav ul{margin: 0;
+    display: inline;
+   list-style-type: none;
+}
+nav ul li{
+    display: inline;
+}
+nav ul li a{
+    list-style-type: none;
+    text-decoration-style: none;
+}
